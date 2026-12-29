@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Versity",
+  "short_name": "Versity",
+  "description": "A VR game where you run, climb and swing with your arms. Play with friends, explore, and survive the monster.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "lang": "en",
+  "dir": "ltr",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#1B1330",
+  "theme_color": "#1B1330",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
