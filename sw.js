@@ -1,6 +1,6 @@
 // Keeps a copy of the game so it still opens without internet. Online, the newest version always wins.
-const CACHE = 'versity-1', PEER = 'https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js';
-const FILES = ['./index.html', './manifest.json', './icon-192.png', './icon-512.png'];
+const CACHE = 'versity-2', PEER = 'https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js';
+const FILES = ['./index.html', './models.js', './manifest.json', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(CACHE);
   await c.addAll(FILES);
